@@ -1,6 +1,6 @@
 # Prix les moins chers : PAR vers FOR
 
-*Releve du 01/01/2027 a 14h25 UTC, 0 combinaisons testees.*
+*Releve du 02/01/2027 a 12h56 UTC, 0 combinaisons testees.*
 
 La version consultable est la page web du depot. Ce fichier est une copie de secours.
 
